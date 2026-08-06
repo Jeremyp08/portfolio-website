@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jeremy Patut — Informatics Student &amp; Web Development</title>
+<meta name="description" content="Portfolio of Jeremy Patut: Informatics Student at President University specializing in web development, Python, Flask, and software engineering.">
+<meta name="theme-color" content="#090c10">
+
+<!-- Link Preview (Open Graph / Twitter) -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Jeremy Patut — Informatics Student & Web Development">
+<meta property="og:description" content="Portfolio of Jeremy Patut: Informatics student at President University specializing in web development, Python, Flask, and software engineering.">
+<meta property="og:image" content="assets/og-image.png">
+<meta property="og:url" content="">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Jeremy Patut — Informatics Student & Web Development">
+<meta name="twitter:description" content="Portfolio of Jeremy Patut: Informatics student at President University specializing in web development, Python, Flask, and software engineering.">
+<meta name="twitter:image" content="assets/og-image.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css?v=14">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png">
+<link rel="shortcut icon" href="assets/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+</head>
+<body>
+
+<div class="backdrop"></div>
+<div class="cursor-glow" id="cursorGlow"></div>
+<div class="noise-overlay"></div>
+
+<!-- ============================= NAVBAR ============================= -->
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#home" class="nav-brand">
+      <span class="brand-mark" id="navMonogram">JP</span>
+      <span class="brand-name" id="navName">Jeremy Patut</span>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Journey</a>
+      <a href="#certificates">Certificates</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="nav-cta">
+      <a href="#contact" class="btn btn-primary btn-sm">Get in Touch</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="nav-drawer" id="navDrawer">
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#experience">Journey</a>
+  <a href="#certificates">Certificates</a>
+  <a href="#contact">Contact</a>
+</div>
+
+<!-- ============================= HERO ============================= -->
+<section id="home" class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <span class="hero-kicker reveal"><i></i><span id="heroAvailability">Available for Opportunities</span></span>
+
+      <h1 class="reveal">Hi, I'm <span class="accent" id="heroName">Jeremy Patut</span></h1>
+      <p class="hero-role reveal" id="heroRole"></p>
+      <p class="hero-summary reveal" id="heroSummary"></p>
+
+      <div class="hero-actions reveal">
+        <a href="assets/cv.pdf" class="btn btn-primary btn-magnetic" id="downloadCvBtn" download>Download CV</a>
+        <a href="#contact" class="btn btn-ghost btn-magnetic">Get In Touch</a>
+      </div>
+
+      <div class="hero-social reveal" id="heroSocial"></div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="hex-wrap reveal">
+        <div class="hex-ring"></div>
+        <div class="hex-shape">
+        <span class="glyph" id="heroGlyph">JP</span>
+        <img class="hero-photo" id="heroPhoto" alt="" loading="lazy">
+      </div>
+        <span class="orbit-badge b1" title="Python"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" loading="lazy"></span>
+        <span class="orbit-badge b2" title="Linux"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" alt="Linux" loading="lazy"></span>
+        <span class="orbit-badge b3" title="MySQL"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL" loading="lazy"></span>
+        <span class="orbit-badge b4" title="JavaScript"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript" loading="lazy"></span>
+        <span class="orbit-badge b5" title="Git"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git" loading="lazy"></span>
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll-cue"><span>SCROLL</span><span class="line"></span></div>
+</section>
+
+<!-- ============================= ABOUT ============================= -->
+<section id="about">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">About</span>
+      <h2>About Me</h2>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-frame reveal" id="aboutFrame">
+        <div class="avatar-ring"><span id="aboutGlyph">JP</span></div>
+      </div>
+
+      <div class="about-copy reveal">
+        <h3 id="aboutName">Hi, I'm Jeremy Patut</h3>
+        <p id="aboutIntro"></p>
+        <p id="aboutParagraph"></p>
+
+        <div class="info-grid" id="infoGrid"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= SKILLS ============================= -->
+<section id="skills">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Skills</span>
+      <h2>Technical Skills</h2>
+      <p>Technologies and tools I work with to build web applications and software solutions.</p>
+    </div>
+
+    <div class="skill-tabs" id="skillTabs"></div>
+    <div class="skills-grid reveal-stagger" id="skillsGrid"></div>
+  </div>
+</section>
+
+<!-- ============================= PROJECTS ============================= -->
+<section id="projects">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Projects</span>
+      <h2>Featured Projects</h2>
+      <p>Selected software engineering and web applications I have built.</p>
+    </div>
+
+    <div class="filter-row" id="filterRow"></div>
+    <div class="projects-grid reveal-stagger" id="projectsGrid"></div>
+  </div>
+</section>
+
+<!-- ============================= EXPERIENCE / EDUCATION ============================= -->
+<section id="experience">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Journey</span>
+      <h2>Education &amp; Experience</h2>
+      <p>My academic path at President University and technical development journey.</p>
+    </div>
+
+    <div class="timeline" id="timeline"></div>
+  </div>
+</section>
+
+<!-- ============================= CERTIFICATES ============================= -->
+<section id="certificates">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Certifications</span>
+      <h2>Certificates &amp; Achievements</h2>
+      <p>Official certifications representing my continuous learning and technical achievements.</p>
+    </div>
+    <div class="cert-grid reveal-stagger" id="certGrid"></div>
+  </div>
+</section>
+
+<!-- ============================= STATS ============================= -->
+<section id="stats">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Overview</span>
+      <h2>Key Metrics</h2>
+      <p>Highlights of my academic and project achievements.</p>
+    </div>
+    <div class="stats-grid reveal-stagger" id="statsGrid"></div>
+  </div>
+</section>
+
+<!-- ============================= CONTACT ============================= -->
+<section id="contact">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Contact</span>
+      <h2>Get In Touch</h2>
+      <p>Have a question, collaboration idea, or project proposal? Feel free to contact me.</p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-col reveal" id="contactCol"></div>
+
+      <form class="form-card reveal" id="contactForm">
+        <div class="form-two">
+          <div class="form-row">
+            <label for="fName">Name</label>
+            <input id="fName" name="name" type="text" placeholder="Your name" required>
+          </div>
+          <div class="form-row">
+            <label for="fEmail">Email</label>
+            <input id="fEmail" name="email" type="email" placeholder="Your email address" required>
+          </div>
+        </div>
+        <div class="form-row">
+          <label for="fSubject">Subject</label>
+          <input id="fSubject" name="subject" type="text" placeholder="What is this regarding?">
+        </div>
+        <div class="form-row">
+          <label for="fMessage">Message</label>
+          <textarea id="fMessage" name="message" placeholder="Write your message here..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Send Message</button>
+        <p class="form-status" id="formStatus"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= FOOTER ============================= -->
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <span class="footer-mono">© <span id="year"></span> <b id="footerName">Jeremy Patut</b>. All rights reserved.</span>
+    <div class="hero-social" id="footerSocial"></div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+</button>
+
+<!-- ============================= CERTIFICATE MODAL ============================= -->
+<div class="modal-overlay" id="certModal">
+  <div class="modal-card modal-card-wide">
+    <button class="icon-btn modal-close" id="modalClose" aria-label="Close">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <span class="eyebrow" id="modalType">Certification</span>
+    <div class="modal-cert-img-wrap" id="modalCertImgWrap">
+      <img id="modalCertImg" src="" alt="Certificate Preview" class="modal-cert-img">
+    </div>
+    <h3 id="modalTitle">Certificate Title</h3>
+    <p class="form-note" style="margin-top:8px;font-size:14px;color:var(--teal);" id="modalIssuer">Issuer</p>
+    <p class="form-note" id="modalDate" style="margin-top:4px;">Date</p>
+    <p class="form-note" id="modalCertId" style="font-family: var(--mono); margin-top:6px; color: var(--amber);"></p>
+    <p class="modal-detail" id="modalCertDetails" style="margin-top: 12px;"></p>
+  </div>
+</div>
+
+<!-- ============================= PROJECT MODAL ============================= -->
+<div class="modal-overlay" id="projectModal">
+  <div class="modal-card modal-card-wide">
+    <button class="icon-btn modal-close" id="projectModalClose" aria-label="Close">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <span class="eyebrow" id="pmCategory">Project</span>
+    <div class="modal-visual" id="pmVisual"><span class="project-glyph" id="pmGlyph"></span></div>
+    <div class="project-gallery" id="pmGallery"></div>
+    <h3 id="pmTitle">Project Title</h3>
+    <p class="modal-detail" id="pmDetails">Detailed project description.</p>
+
+    <div class="modal-highlights" id="pmHighlights"></div>
+
+    <div class="project-tags" id="pmTags"></div>
+
+    <div class="modal-actions">
+      <a href="#" target="_blank" rel="noopener" class="btn btn-primary btn-sm" id="pmDemo">Live Demo</a>
+      <a href="#" target="_blank" rel="noopener" class="btn btn-ghost btn-sm" id="pmGithub">GitHub</a>
+    </div>
+  </div>
+</div>
+
+<script src="js/data.js?v=14"></script>
+<script src="js/icons.js?v=14"></script>
+<script src="js/script.js?v=14"></script>
+</body>
+</html>
